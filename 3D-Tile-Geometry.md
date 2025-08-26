@@ -3,7 +3,7 @@
 The normal is computed by the cross product of the first two edge vectors:
 
 $$
-n = (v1 - v0) × (v2 - v0) / ||(v1 - v0) × (v2 - v0)||
+n = \frac{(v1 - v0) × (v2 - v0)} { ||(v1 - v0) × (v2 - v0)||}
 $$
 
 ## Vertex Ordering Guidelines
