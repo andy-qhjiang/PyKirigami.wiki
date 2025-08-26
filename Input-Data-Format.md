@@ -1,7 +1,3 @@
-# Input Data Format
-
-Defines the geometric shape and connections of each kirigami tile.
-
 ## Vertices File Format
 Each line represents one polygonal tile with 3n space-separated float values:
 
