@@ -6,7 +6,6 @@
 x1 y1 z1 x2 y2 z2 x3 y3 z3 ... xn yn zn
 ```
 
-![Illustration about how vertex file is organized](gallery/vertices_demo.png "An illustration of the vertex coordinates encoded in the input file via file parsing")
 
 **Example** (Triangle):
 ```
@@ -25,8 +24,6 @@ x1 y1 z1 x2 y2 z2 x3 y3 z3 ... xn yn zn
 
 ### Constraints File Format
 **Purpose**: Defines point-to-point connections between kirigami tiles
-
-![Illustration for how constraint file represents connection](gallery/constraint_demo.png "")
 
 **Format**: Each line specifies a connection between two tiles
 ```
