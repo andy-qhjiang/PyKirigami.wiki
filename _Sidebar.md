@@ -12,7 +12,6 @@
 ### 🛠️ Advanced & Dev
 * [Troubleshooting & FAQ](Troubleshooting)
 * [Developer Architecture Guide](Developer-Guide)
-* [Advanced Usage](Advanced-Usage)
 
 ### 🔗 Useful Links
 * [Main Repository](https://github.com/andy-qhjiang/PyKirigami)
