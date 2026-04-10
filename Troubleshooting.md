@@ -16,17 +16,8 @@
   - Check that target configuration is physically achievable
   - Verify constraint connections allow required movement
 
-#### Objects Fall Through Ground
-- **Symptoms**: Simulation objects pass through the ground plane
-- **Solutions**:
-  - Enable `--ground_plane` option
-  - Check that gravity is set appropriately (try `--gravity -100`)
-  - Increase collision margin in physics settings
+### File Format Errors
 
-#### Excessive Oscillation
-- **Symptoms**: Objects vibrate or oscillate around target positions
-- **Solutions**:
-  - Increase `force_damping` to 75.0-150.0
-  - Increase system damping: `--linear_damping 2.5 --angular_damping 2.5`
-  - Reduce `spring_stiffness` for gentler convergence
-  - Check timestep is appropriate for force magnitudes
+#### Vertex Count Mismatch
+- **Error**: Target file has different number of tiles than initial vertices
+- **Solution**: Ensure target vertices file has exactly same number of lines as vertices file
