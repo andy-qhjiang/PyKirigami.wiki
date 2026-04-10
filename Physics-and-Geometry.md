@@ -29,7 +29,7 @@ n = (v1 - v0) × (v2 - v0) / ||(v1 - v0) × (v2 - v0)||
 
 ### Target-Based Deployment Forces
 
-The simulator uses a sophisticated vertex-based force model to guide kirigami structures toward their target configurations. This system operates by applying forces to individual vertices and computing the resultant forces and torques for each tile.
+The simulator uses a simple vertex-based force model to guide kirigami structures toward their target configurations. This system operates by applying forces to individual vertices and computing the resultant forces and torques for each tile.
 
 #### Vertex-Based Force Calculation
 **Individual Vertex Force**: For each vertex `i`:
