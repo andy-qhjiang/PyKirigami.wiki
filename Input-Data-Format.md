@@ -45,7 +45,7 @@ tile1_index vertex1_index tile2_index vertex2_index connection_type
 - All connections are implemented as point-to-point constraints
 - Tile indices and vertex indices refer to the order in the corresponding file (0-indexed)
 - Connection type determines whether bottom or top face vertices are connected, the program will create bottom vertex connection if there is no specific assignment like connection [p,i,q,j] without type.
-- All indices are converted to 0-based internally (subtract 1 from 1-based indices)
+- All indices should be 0-based.
 
 ### Target Vertices File Format (Optional)
 **Purpose**: Defines the desired final configuration for target-based deployment
