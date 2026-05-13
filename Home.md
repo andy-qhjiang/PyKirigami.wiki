@@ -32,7 +32,7 @@ PyKirigami is an open-source Python toolbox for simulating the 2D and 3D deploym
 ```bash
 # Clone the repository
 git clone [repository-url]
-cd Kirigami_simulation_3D
+cd PyKirigami
 
 # Install dependencies
 pip install numpy pybullet
