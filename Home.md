@@ -53,13 +53,9 @@ conda install -c conda-forge numpy pybullet
 
 ### Target-Based Deployment (Recommended)
 ```bash
-python run_sim.py --model partialSphere --brick_thickness 0.02
+python run_sim.py --model partialSphere
 ```
 
-### Basic Physics Simulation
-```bash
-python run_sim.py --model tangram --ground_plane --gravity -100 --brick_thickness 0.2
-```
 
 ### Running Your First Simulation
 1. Prepare your input files (vertices, constraints, and optionally target vertices)
