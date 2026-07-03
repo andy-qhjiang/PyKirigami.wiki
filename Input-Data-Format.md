@@ -33,6 +33,7 @@ tile1_index vertex1_index tile2_index vertex2_index connection_type
 **Connection Types**:
 - `1`: Bottom vertex connection (spherical joint)
 - `2`: Top vertex connection (spherical joint)
+- `3`: Both Bottom and Top vertex connection (Forming an equivalent hinge)
 
 **Example**:
 ```
